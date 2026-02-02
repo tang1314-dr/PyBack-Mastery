@@ -1,0 +1,991 @@
+{
+  "modules": [
+    {
+      "id": "module-01-python-basics",
+      "title": "Python基础语法",
+      "description": "学习Python语言的基础语法和核心概念，基于day01_basics的内容，包括变量、数据类型、运算符和用户输入。",
+      "order": 1,
+      "prerequisites": [],
+      "learning_objectives": [
+        "理解什么是变量和变量命名规则",
+        "掌握Python基本数据类型：int, float, str, bool",
+        "学会进行数字运算和字符串操作",
+        "掌握用户输入处理：input()函数",
+        "编写第一个Python程序"
+      ],
+      "estimated_hours": 3,
+      "source_day": "day01_basics",
+      "topics": [
+        {
+          "id": "topic-01-01",
+          "title": "变量和数据类型",
+          "content": "学习变量命名规则和Python的基本数据类型：整数、浮点数、字符串、布尔值。",
+          "order": 1
+        },
+        {
+          "id": "topic-01-02",
+          "title": "数字运算",
+          "content": "学习Python中的数学运算符：+, -, *, /, **, %。",
+          "order": 2
+        },
+        {
+          "id": "topic-01-03",
+          "title": "字符串操作",
+          "content": "学习字符串的拼接、重复、格式化等基本操作。",
+          "order": 3
+        },
+        {
+          "id": "topic-01-04",
+          "title": "用户输入",
+          "content": "学习使用input()函数获取用户输入并进行类型转换。",
+          "order": 4
+        }
+      ],
+      "code_examples": [
+        {
+          "id": "example-01-01",
+          "title": "个人信息展示",
+          "description": "展示如何使用变量和字符串格式化来处理个人信息。",
+          "file_path": "learning_materials/day01_basics/example1_personal_info.py",
+          "language": "python",
+          "dependencies": [],
+          "tags": ["变量", "字符串", "格式化"]
+        },
+        {
+          "id": "example-01-02",
+          "title": "简单计算器",
+          "description": "演示基本的数学运算和用户输入处理。",
+          "file_path": "learning_materials/day01_basics/example2_calculator.py",
+          "language": "python",
+          "dependencies": [],
+          "tags": ["运算", "用户输入", "类型转换"]
+        },
+        {
+          "id": "example-01-03",
+          "title": "用户输入处理",
+          "description": "展示如何获取和处理用户输入，包括类型转换和验证。",
+          "file_path": "learning_materials/day01_basics/example3_user_input.py",
+          "language": "python",
+          "dependencies": [],
+          "tags": ["用户输入", "类型转换", "验证"]
+        }
+      ],
+      "practice_projects": [
+        {
+          "id": "project-01-01",
+          "title": "BMI计算器",
+          "description": "创建一个BMI（身体质量指数）计算器，获取用户的身高和体重，计算并显示BMI值和健康状态。这个项目将帮助你掌握基本的用户输入处理、数学计算和条件判断。",
+          "difficulty": "beginner",
+          "requirements": [
+            "获取用户输入的身高（米）和体重（公斤）",
+            "使用正确的BMI计算公式：体重 / (身高^2)",
+            "根据BMI值判断健康状态（偏瘦、正常、偏胖、肥胖）",
+            "显示格式化的计算结果和健康建议",
+            "添加输入验证，确保输入的是有效数字",
+            "提供友好的用户界面和清晰的提示信息"
+          ],
+          "scaffold_path": "learning_materials/day01_basics/project_bmi_calculator.py",
+          "solution_path": "learning_materials/day01_basics/project_bmi_calculator.py",
+          "test_file_path": null,
+          "estimated_hours": 1,
+          "tags": ["计算", "用户输入", "条件判断", "基础项目", "健康管理"]
+        }
+      ]
+    },
+    {
+      "id": "module-02-data-structures",
+      "title": "数据结构基础",
+      "description": "学习Python的数据结构，基于day02_lists_dicts的内容，掌握列表和字典的使用方法。",
+      "order": 2,
+      "prerequisites": ["module-01-python-basics"],
+      "learning_objectives": [
+        "掌握列表的创建、访问和常用操作",
+        "学会使用列表方法：append(), insert(), remove(), pop(), sort()",
+        "掌握字典的创建、访问和修改",
+        "学会使用字典方法：keys(), values(), items(), get()",
+        "理解何时使用列表，何时使用字典"
+      ],
+      "estimated_hours": 3,
+      "source_day": "day02_lists_dicts",
+      "topics": [
+        {
+          "id": "topic-02-01",
+          "title": "列表基础",
+          "content": "学习列表的创建、访问、切片和基本操作。",
+          "order": 1
+        },
+        {
+          "id": "topic-02-02",
+          "title": "列表方法",
+          "content": "学习列表的常用方法：添加、删除、排序等操作。",
+          "order": 2
+        },
+        {
+          "id": "topic-02-03",
+          "title": "字典基础",
+          "content": "学习字典的创建、访问、修改和基本操作。",
+          "order": 3
+        },
+        {
+          "id": "topic-02-04",
+          "title": "字典方法",
+          "content": "学习字典的常用方法和遍历技巧。",
+          "order": 4
+        }
+      ],
+      "code_examples": [
+        {
+          "id": "example-02-01",
+          "title": "购物清单管理",
+          "description": "演示如何使用列表来管理购物清单，包括添加、删除和显示商品。",
+          "file_path": "learning_materials/day02_lists_dicts/example1_shopping_list.py",
+          "language": "python",
+          "dependencies": [],
+          "tags": ["列表", "管理", "用户交互"]
+        },
+        {
+          "id": "example-02-02",
+          "title": "学生信息管理",
+          "description": "演示如何使用字典来存储和管理学生信息。",
+          "file_path": "learning_materials/day02_lists_dicts/example2_student_info.py",
+          "language": "python",
+          "dependencies": [],
+          "tags": ["字典", "信息管理", "数据结构"]
+        },
+        {
+          "id": "example-02-03",
+          "title": "班级成绩统计",
+          "description": "演示如何结合使用列表和字典来处理班级成绩数据。",
+          "file_path": "learning_materials/day02_lists_dicts/example3_class_scores.py",
+          "language": "python",
+          "dependencies": [],
+          "tags": ["列表", "字典", "数据处理", "统计"]
+        }
+      ],
+      "practice_projects": [
+        {
+          "id": "project-02-01",
+          "title": "待办事项管理器",
+          "description": "创建一个功能完整的待办事项管理器，支持添加、删除、查看和标记完成任务。这个项目将帮助你掌握列表操作、字典使用和用户界面设计。",
+          "difficulty": "beginner",
+          "requirements": [
+            "使用列表和字典存储待办事项数据",
+            "实现添加新任务功能（包含任务描述和状态）",
+            "实现删除任务功能（按索引或任务名称）",
+            "实现查看所有任务功能（显示编号、内容、状态）",
+            "实现标记任务完成功能",
+            "提供用户友好的菜单界面和操作提示",
+            "添加任务搜索和筛选功能（已完成/未完成）",
+            "实现数据持久化（可选：保存到文件）"
+          ],
+          "scaffold_path": "learning_materials/day02_lists_dicts/project_todo_manager.py",
+          "solution_path": "learning_materials/day02_lists_dicts/project_todo_manager.py",
+          "test_file_path": null,
+          "estimated_hours": 2,
+          "tags": ["列表", "字典", "用户界面", "任务管理", "菜单系统", "数据结构"]
+        }
+      ]
+    },
+    {
+      "id": "module-03-control-flow",
+      "title": "程序控制流",
+      "description": "学习程序控制流，基于day03_control_flow的内容，掌握条件语句和循环结构。",
+      "order": 3,
+      "prerequisites": ["module-02-data-structures"],
+      "learning_objectives": [
+        "掌握if/elif/else条件语句的使用",
+        "学会使用比较运算符和逻辑运算符",
+        "掌握for循环遍历列表、字符串、range()",
+        "掌握while循环的条件控制",
+        "理解break和continue的用法",
+        "学会使用嵌套循环"
+      ],
+      "estimated_hours": 3,
+      "source_day": "day03_control_flow",
+      "topics": [
+        {
+          "id": "topic-03-01",
+          "title": "条件语句",
+          "content": "学习if、elif、else语句和比较运算符的使用。",
+          "order": 1
+        },
+        {
+          "id": "topic-03-02",
+          "title": "逻辑运算符",
+          "content": "学习and、or、not逻辑运算符的使用。",
+          "order": 2
+        },
+        {
+          "id": "topic-03-03",
+          "title": "for循环",
+          "content": "学习for循环遍历不同类型的数据结构。",
+          "order": 3
+        },
+        {
+          "id": "topic-03-04",
+          "title": "while循环",
+          "content": "学习while循环的条件控制和循环控制语句。",
+          "order": 4
+        },
+        {
+          "id": "topic-03-05",
+          "title": "嵌套循环",
+          "content": "学习循环的嵌套使用和复杂逻辑控制。",
+          "order": 5
+        }
+      ],
+      "code_examples": [
+        {
+          "id": "example-03-01",
+          "title": "成绩等级判断",
+          "description": "演示如何使用条件语句来判断学生成绩等级。",
+          "file_path": "learning_materials/day03_control_flow/example1_grade_calculator.py",
+          "language": "python",
+          "dependencies": [],
+          "tags": ["条件语句", "成绩判断", "逻辑控制"]
+        },
+        {
+          "id": "example-03-02",
+          "title": "数字模式",
+          "description": "演示如何使用循环来生成各种数字模式。",
+          "file_path": "learning_materials/day03_control_flow/example2_number_patterns.py",
+          "language": "python",
+          "dependencies": [],
+          "tags": ["循环", "模式", "嵌套循环"]
+        },
+        {
+          "id": "example-03-03",
+          "title": "简单游戏",
+          "description": "演示如何结合条件语句和循环来创建简单的交互游戏。",
+          "file_path": "learning_materials/day03_control_flow/example3_simple_games.py",
+          "language": "python",
+          "dependencies": [],
+          "tags": ["游戏", "用户交互", "循环控制"]
+        }
+      ],
+      "practice_projects": [
+        {
+          "id": "project-03-01",
+          "title": "猜数字游戏",
+          "description": "创建一个完整版的猜数字游戏，包含统计功能、难度选择等高级特性。",
+          "difficulty": "beginner",
+          "requirements": [
+            "生成随机数字供用户猜测",
+            "提供用户输入和反馈机制",
+            "实现猜测次数统计",
+            "提供难度选择（不同范围）",
+            "实现游戏重玩功能",
+            "显示游戏统计信息"
+          ],
+          "scaffold_path": "learning_materials/day03_control_flow/project_guess_number_game.py",
+          "solution_path": "learning_materials/day03_control_flow/project_guess_number_game.py",
+          "test_file_path": null,
+          "estimated_hours": 2,
+          "tags": ["游戏", "随机数", "循环", "统计", "用户交互"]
+        }
+      ]
+    },
+    {
+      "id": "module-04-functions",
+      "title": "函数编程",
+      "description": "学习函数的定义和使用，基于day04_functions的内容，掌握函数参数、返回值和作用域。",
+      "order": 4,
+      "prerequisites": ["module-03-control-flow"],
+      "learning_objectives": [
+        "理解函数的概念和作用",
+        "学会定义和调用函数",
+        "掌握函数参数的不同类型：位置参数、关键字参数、默认参数",
+        "理解返回值的概念和使用",
+        "掌握函数的作用域：局部变量、全局变量",
+        "学会编写函数文档字符串"
+      ],
+      "estimated_hours": 3,
+      "source_day": "day04_functions",
+      "topics": [
+        {
+          "id": "topic-04-01",
+          "title": "函数定义",
+          "content": "学习使用def关键字定义函数和函数的基本结构。",
+          "order": 1
+        },
+        {
+          "id": "topic-04-02",
+          "title": "函数参数",
+          "content": "学习不同类型的函数参数：位置参数、关键字参数、默认参数、可变参数。",
+          "order": 2
+        },
+        {
+          "id": "topic-04-03",
+          "title": "返回值",
+          "content": "学习return语句和函数返回值的使用。",
+          "order": 3
+        },
+        {
+          "id": "topic-04-04",
+          "title": "作用域",
+          "content": "学习局部变量、全局变量和作用域的概念。",
+          "order": 4
+        },
+        {
+          "id": "topic-04-05",
+          "title": "函数文档",
+          "content": "学习编写函数文档字符串和函数设计原则。",
+          "order": 5
+        }
+      ],
+      "code_examples": [
+        {
+          "id": "example-04-01",
+          "title": "数学计算函数库",
+          "description": "演示如何创建数学计算函数库，包含各种数学运算函数。",
+          "file_path": "learning_materials/day04_functions/example1_math_functions.py",
+          "language": "python",
+          "dependencies": [],
+          "tags": ["函数", "数学计算", "函数库"]
+        },
+        {
+          "id": "example-04-02",
+          "title": "字符串处理函数",
+          "description": "演示如何创建字符串处理函数，包含各种字符串操作。",
+          "file_path": "learning_materials/day04_functions/example2_string_functions.py",
+          "language": "python",
+          "dependencies": [],
+          "tags": ["函数", "字符串处理", "文本操作"]
+        },
+        {
+          "id": "example-04-03",
+          "title": "数据处理函数",
+          "description": "演示如何创建数据处理函数，处理列表和字典数据。",
+          "file_path": "learning_materials/day04_functions/example3_data_functions.py",
+          "language": "python",
+          "dependencies": [],
+          "tags": ["函数", "数据处理", "列表", "字典"]
+        }
+      ],
+      "practice_projects": [
+        {
+          "id": "project-04-01",
+          "title": "多功能计算器",
+          "description": "创建一个多功能计算器，使用函数来组织不同的计算功能。",
+          "difficulty": "intermediate",
+          "requirements": [
+            "实现基本数学运算函数（加减乘除）",
+            "实现高级数学函数（幂运算、开方等）",
+            "实现计算历史记录功能",
+            "提供用户友好的菜单界面",
+            "使用函数组织代码结构",
+            "添加输入验证和错误处理"
+          ],
+          "scaffold_path": "learning_materials/day04_functions/project_calculator.py",
+          "solution_path": "learning_materials/day04_functions/project_calculator.py",
+          "test_file_path": null,
+          "estimated_hours": 3,
+          "tags": ["函数", "计算器", "菜单系统", "错误处理"]
+        }
+      ]
+    },
+    {
+      "id": "module-05-oop",
+      "title": "面向对象编程",
+      "description": "学习面向对象编程基础，基于day05_oop的内容，掌握类、对象、继承和特殊方法。",
+      "order": 5,
+      "prerequisites": ["module-04-functions"],
+      "learning_objectives": [
+        "理解类和对象的概念",
+        "学会定义类和创建对象",
+        "掌握构造方法__init__的使用",
+        "理解实例属性和类属性的区别",
+        "掌握继承的概念和super()函数的使用",
+        "学会使用特殊方法（魔法方法）"
+      ],
+      "estimated_hours": 3,
+      "source_day": "day05_oop",
+      "topics": [
+        {
+          "id": "topic-05-01",
+          "title": "类和对象",
+          "content": "学习类的定义、对象的创建和基本概念。",
+          "order": 1
+        },
+        {
+          "id": "topic-05-02",
+          "title": "构造方法",
+          "content": "学习__init__构造方法和对象初始化。",
+          "order": 2
+        },
+        {
+          "id": "topic-05-03",
+          "title": "属性和方法",
+          "content": "学习实例属性、类属性、实例方法和类方法。",
+          "order": 3
+        },
+        {
+          "id": "topic-05-04",
+          "title": "继承",
+          "content": "学习类的继承和super()函数的使用。",
+          "order": 4
+        },
+        {
+          "id": "topic-05-05",
+          "title": "特殊方法",
+          "content": "学习__str__、__len__、__eq__等特殊方法的使用。",
+          "order": 5
+        }
+      ],
+      "code_examples": [
+        {
+          "id": "example-05-01",
+          "title": "基础类定义",
+          "description": "演示如何定义基础类，包括属性、方法和构造函数。",
+          "file_path": "learning_materials/day05_oop/example1_basic_classes.py",
+          "language": "python",
+          "dependencies": [],
+          "tags": ["类", "对象", "构造方法", "属性"]
+        },
+        {
+          "id": "example-05-02",
+          "title": "继承示例",
+          "description": "演示类的继承关系和super()函数的使用。",
+          "file_path": "learning_materials/day05_oop/example2_inheritance.py",
+          "language": "python",
+          "dependencies": [],
+          "tags": ["继承", "super", "多态", "方法重写"]
+        },
+        {
+          "id": "example-05-03",
+          "title": "特殊方法",
+          "description": "演示特殊方法（魔法方法）的定义和使用。",
+          "file_path": "learning_materials/day05_oop/example3_special_methods.py",
+          "language": "python",
+          "dependencies": [],
+          "tags": ["特殊方法", "魔法方法", "__str__", "__len__"]
+        }
+      ],
+      "practice_projects": [
+        {
+          "id": "project-05-01",
+          "title": "银行账户系统",
+          "description": "创建一个银行账户系统，使用面向对象编程来管理不同类型的账户。这个项目将帮助你掌握类的设计、继承关系和封装原则。",
+          "difficulty": "intermediate",
+          "requirements": [
+            "定义基础账户类（Account）包含基本属性和方法",
+            "实现储蓄账户类（SavingsAccount）继承自基础账户",
+            "实现支票账户类（CheckingAccount）继承自基础账户",
+            "实现存款、取款、查询余额等核心功能",
+            "使用继承来共享通用功能，避免代码重复",
+            "实现账户信息的字符串表示（__str__方法）",
+            "添加账户类型特有的功能（如储蓄账户利息计算）",
+            "实现账户交易历史记录功能",
+            "添加账户安全验证机制（如密码验证）",
+            "创建银行类来管理多个账户"
+          ],
+          "scaffold_path": "learning_materials/day05_oop/project_bank_account_system.py",
+          "solution_path": "learning_materials/day05_oop/project_bank_account_system.py",
+          "test_file_path": null,
+          "estimated_hours": 3,
+          "tags": ["面向对象", "继承", "封装", "银行系统", "类设计", "多态"]
+        }
+      ]
+    },
+    {
+      "id": "module-06-project-architecture",
+      "title": "项目架构设计",
+      "description": "学习项目设计和架构，基于day06_comprehensive_project的内容，掌握项目结构和类协作。",
+      "order": 6,
+      "prerequisites": ["module-05-oop"],
+      "learning_objectives": [
+        "学会设计和规划一个完整的项目",
+        "掌握项目结构和代码组织",
+        "理解类的协作关系",
+        "学会使用枚举类型（Enum）",
+        "掌握日期时间处理（datetime）",
+        "学会生成唯一标识符（UUID）"
+      ],
+      "estimated_hours": 4,
+      "source_day": "day06_comprehensive_project",
+      "topics": [
+        {
+          "id": "topic-06-01",
+          "title": "项目架构设计",
+          "content": "学习如何设计项目架构和规划项目结构。",
+          "order": 1
+        },
+        {
+          "id": "topic-06-02",
+          "title": "类的协作关系",
+          "content": "学习多个类之间的协作和交互。",
+          "order": 2
+        },
+        {
+          "id": "topic-06-03",
+          "title": "枚举类型",
+          "content": "学习使用Enum定义常量和状态。",
+          "order": 3
+        },
+        {
+          "id": "topic-06-04",
+          "title": "日期时间处理",
+          "content": "学习datetime模块的使用和时间处理。",
+          "order": 4
+        },
+        {
+          "id": "topic-06-05",
+          "title": "项目组织结构",
+          "content": "学习项目文件组织和模块化设计。",
+          "order": 5
+        }
+      ],
+      "code_examples": [
+        {
+          "id": "example-06-01",
+          "title": "枚举类型使用",
+          "description": "演示如何使用Python的Enum类来定义常量和状态，包括枚举的比较、遍历和实际应用。",
+          "file_path": "learning_materials/day06_comprehensive_project/example1_enum_usage.py",
+          "language": "python",
+          "dependencies": [],
+          "tags": ["枚举", "Enum", "常量", "状态管理"]
+        },
+        {
+          "id": "example-06-02",
+          "title": "日期时间和UUID处理",
+          "description": "演示如何使用datetime模块处理日期时间，以及如何生成唯一标识符UUID。",
+          "file_path": "learning_materials/day06_comprehensive_project/example2_datetime_uuid.py",
+          "language": "python",
+          "dependencies": [],
+          "tags": ["日期时间", "UUID", "时间计算", "格式化"]
+        },
+        {
+          "id": "example-06-03",
+          "title": "类的协作关系",
+          "description": "演示如何设计多个类之间的协作关系，实现复杂的业务逻辑和项目管理功能。",
+          "file_path": "learning_materials/day06_comprehensive_project/example3_class_collaboration.py",
+          "language": "python",
+          "dependencies": [],
+          "tags": ["类协作", "面向对象设计", "项目管理", "依赖关系"]
+        }
+      ],
+      "practice_projects": [
+        {
+          "id": "project-06-01",
+          "title": "任务管理系统（第一部分）",
+          "description": "开发个人任务管理系统的第一部分，实现基本的任务管理功能和项目架构。",
+          "difficulty": "intermediate",
+          "requirements": [
+            "设计任务类（Task）和任务管理器类",
+            "实现任务的创建、修改、删除功能",
+            "使用枚举定义任务状态和优先级",
+            "实现日期时间处理和截止日期管理",
+            "使用UUID生成唯一任务标识",
+            "设计清晰的项目结构"
+          ],
+          "scaffold_path": "learning_materials/day06_comprehensive_project/project_task_manager_part1.py",
+          "solution_path": "learning_materials/day06_comprehensive_project/project_task_manager_part1.py",
+          "test_file_path": null,
+          "estimated_hours": 4,
+          "tags": ["项目架构", "任务管理", "枚举", "日期时间", "UUID"]
+        }
+      ]
+    },
+    {
+      "id": "module-07-data-persistence",
+      "title": "数据持久化和文件处理",
+      "description": "学习数据存储和文件操作，基于day07_comprehensive_project的内容，掌握JSON处理、文件I/O和数据备份。",
+      "order": 7,
+      "prerequisites": ["module-06-project-architecture"],
+      "learning_objectives": [
+        "掌握JSON文件的读写操作",
+        "学会使用pathlib进行文件路径处理",
+        "掌握logging模块进行日志记录",
+        "学会处理CSV文件格式",
+        "理解异常处理和错误管理",
+        "掌握用户界面设计和彩色输出"
+      ],
+      "estimated_hours": 4,
+      "source_day": "day07_comprehensive_project",
+      "topics": [
+        {
+          "id": "topic-07-01",
+          "title": "JSON文件处理",
+          "content": "学习JSON格式的数据序列化和反序列化。",
+          "order": 1
+        },
+        {
+          "id": "topic-07-02",
+          "title": "文件路径处理",
+          "content": "学习使用pathlib模块进行文件和目录操作。",
+          "order": 2
+        },
+        {
+          "id": "topic-07-03",
+          "title": "日志记录",
+          "content": "学习使用logging模块记录程序运行日志。",
+          "order": 3
+        },
+        {
+          "id": "topic-07-04",
+          "title": "CSV文件处理",
+          "content": "学习CSV文件的读写和数据导入导出。",
+          "order": 4
+        },
+        {
+          "id": "topic-07-05",
+          "title": "异常处理",
+          "content": "学习异常处理机制和错误管理策略。",
+          "order": 5
+        }
+      ],
+      "code_examples": [
+        {
+          "id": "example-07-01",
+          "title": "JSON文件处理",
+          "description": "演示如何使用JSON格式进行数据的序列化和反序列化，包括文件读写和错误处理。",
+          "file_path": "learning_materials/day07_comprehensive_project/example1_json_file_handling.py",
+          "language": "python",
+          "dependencies": [],
+          "tags": ["JSON", "文件处理", "数据序列化", "配置管理"]
+        },
+        {
+          "id": "example-07-02",
+          "title": "文件路径和日志记录",
+          "description": "演示pathlib模块的文件路径操作和logging模块的日志记录功能。",
+          "file_path": "learning_materials/day07_comprehensive_project/example2_pathlib_logging.py",
+          "language": "python",
+          "dependencies": [],
+          "tags": ["pathlib", "logging", "文件操作", "日志管理"]
+        },
+        {
+          "id": "example-07-03",
+          "title": "异常处理和错误管理",
+          "description": "演示如何正确处理异常，实现健壮的错误管理机制。",
+          "file_path": "learning_materials/day07_comprehensive_project/example3_exception_handling.py",
+          "language": "python",
+          "dependencies": [],
+          "tags": ["异常处理", "错误管理", "try-except", "自定义异常"]
+        }
+      ],
+      "practice_projects": [
+        {
+          "id": "project-07-01",
+          "title": "完整的任务管理系统",
+          "description": "完成个人任务管理系统，实现数据持久化、用户界面和完整功能。",
+          "difficulty": "intermediate",
+          "requirements": [
+            "实现JSON文件数据存储和加载",
+            "创建友好的命令行用户界面",
+            "添加数据导入导出功能（CSV格式）",
+            "实现配置管理和日志记录",
+            "添加完整的异常处理和错误管理",
+            "优化用户体验和代码质量"
+          ],
+          "scaffold_path": "learning_materials/day07_comprehensive_project/project_task_manager_complete.py",
+          "solution_path": "learning_materials/day07_comprehensive_project/project_task_manager_complete.py",
+          "test_file_path": null,
+          "estimated_hours": 4,
+          "tags": ["数据持久化", "用户界面", "文件处理", "完整项目"]
+        }
+      ]
+    },
+    {
+      "id": "module-08-web-framework",
+      "title": "Web框架（FastAPI）",
+      "description": "学习使用FastAPI框架构建现代Web应用程序，掌握路由、请求处理、响应格式化等核心概念。",
+      "order": 8,
+      "prerequisites": ["module-07-data-persistence"],
+      "learning_objectives": [
+        "理解Web应用的基本架构",
+        "掌握FastAPI框架的核心概念",
+        "学会定义路由和处理HTTP请求",
+        "掌握请求参数、请求体和请求头的处理",
+        "学会返回JSON响应和设置状态码",
+        "理解异步编程在Web框架中的应用"
+      ],
+      "estimated_hours": 6,
+      "source_day": "new_content",
+      "topics": [
+        {
+          "id": "topic-08-01",
+          "title": "FastAPI入门",
+          "content": "学习FastAPI框架的基本概念、安装配置和第一个Web应用。",
+          "order": 1
+        },
+        {
+          "id": "topic-08-02",
+          "title": "路由和HTTP方法",
+          "content": "学习如何定义路由、使用不同的HTTP方法（GET、POST、PUT、DELETE）。",
+          "order": 2
+        },
+        {
+          "id": "topic-08-03",
+          "title": "请求处理",
+          "content": "学习如何处理路径参数、查询参数、请求体和请求头。",
+          "order": 3
+        },
+        {
+          "id": "topic-08-04",
+          "title": "响应处理",
+          "content": "学习如何返回JSON响应、设置状态码、处理错误响应。",
+          "order": 4
+        },
+        {
+          "id": "topic-08-05",
+          "title": "数据验证",
+          "content": "学习使用Pydantic模型进行请求数据验证和响应数据序列化。",
+          "order": 5
+        }
+      ],
+      "code_examples": [
+        {
+          "id": "example-08-01",
+          "title": "基本路由定义",
+          "description": "演示如何创建FastAPI应用并定义基本的GET、POST、PUT、DELETE路由。",
+          "file_path": "examples/module-08/01_basic_routes.py",
+          "language": "python",
+          "dependencies": ["fastapi", "uvicorn"],
+          "tags": ["FastAPI", "路由", "HTTP方法"]
+        },
+        {
+          "id": "example-08-02",
+          "title": "请求参数处理",
+          "description": "演示如何处理路径参数、查询参数和请求体数据。",
+          "file_path": "examples/module-08/02_request_handling.py",
+          "language": "python",
+          "dependencies": ["fastapi", "pydantic"],
+          "tags": ["FastAPI", "请求处理", "参数"]
+        },
+        {
+          "id": "example-08-03",
+          "title": "响应和错误处理",
+          "description": "演示如何返回不同格式的响应、设置状态码和处理错误。",
+          "file_path": "examples/module-08/03_response_handling.py",
+          "language": "python",
+          "dependencies": ["fastapi", "uvicorn"],
+          "tags": ["FastAPI", "响应", "错误处理"]
+        }
+      ],
+      "practice_projects": [
+        {
+          "id": "project-08-01",
+          "title": "RESTful任务管理API",
+          "description": "创建一个完整的RESTful API，实现任务的增删改查功能，使用内存存储数据。",
+          "difficulty": "intermediate",
+          "requirements": [
+            "实现GET /tasks获取所有任务",
+            "实现POST /tasks创建新任务",
+            "实现GET /tasks/{id}获取单个任务",
+            "实现PUT /tasks/{id}更新任务",
+            "实现DELETE /tasks/{id}删除任务",
+            "使用Pydantic模型进行数据验证",
+            "返回适当的HTTP状态码"
+          ],
+          "scaffold_path": "examples/module-08/projects/task_api/scaffold",
+          "solution_path": "examples/module-08/projects/task_api/solution",
+          "test_file_path": "examples/module-08/projects/task_api/test_api.py",
+          "estimated_hours": 5,
+          "tags": ["FastAPI", "RESTful API", "CRUD", "数据验证"]
+        }
+      ]
+    },
+    {
+      "id": "module-09-database-operations",
+      "title": "数据库操作（SQLAlchemy）",
+      "description": "学习数据库的基本概念和操作，掌握SQL语言和SQLAlchemy ORM的使用，实现数据的持久化存储。",
+      "order": 9,
+      "prerequisites": ["module-08-web-framework"],
+      "learning_objectives": [
+        "理解关系型数据库的基本概念",
+        "掌握SQL基本操作（CRUD）",
+        "学会使用SQLite进行本地开发",
+        "掌握SQLAlchemy ORM的使用",
+        "理解数据库连接和会话管理",
+        "学会设计数据库表结构"
+      ],
+      "estimated_hours": 6,
+      "source_day": "new_content",
+      "topics": [
+        {
+          "id": "topic-09-01",
+          "title": "数据库基础",
+          "content": "学习关系型数据库的基本概念、表、字段、主键、外键等。",
+          "order": 1
+        },
+        {
+          "id": "topic-09-02",
+          "title": "SQL基础操作",
+          "content": "学习SQL的基本语法，包括SELECT、INSERT、UPDATE、DELETE等操作。",
+          "order": 2
+        },
+        {
+          "id": "topic-09-03",
+          "title": "SQLite使用",
+          "content": "学习如何在Python中使用SQLite数据库进行开发和测试。",
+          "order": 3
+        },
+        {
+          "id": "topic-09-04",
+          "title": "SQLAlchemy ORM",
+          "content": "学习使用SQLAlchemy ORM进行数据库操作，定义模型、查询和关系。",
+          "order": 4
+        },
+        {
+          "id": "topic-09-05",
+          "title": "数据库迁移",
+          "content": "学习使用Alembic进行数据库版本管理和迁移。",
+          "order": 5
+        }
+      ],
+      "code_examples": [
+        {
+          "id": "example-09-01",
+          "title": "SQLite基本操作",
+          "description": "演示如何使用Python的sqlite3模块进行基本的数据库操作。",
+          "file_path": "examples/module-09/01_sqlite_basics.py",
+          "language": "python",
+          "dependencies": [],
+          "tags": ["SQLite", "数据库", "SQL"]
+        },
+        {
+          "id": "example-09-02",
+          "title": "SQLAlchemy模型定义",
+          "description": "演示如何使用SQLAlchemy定义数据模型、创建表和建立关系。",
+          "file_path": "examples/module-09/02_sqlalchemy_models.py",
+          "language": "python",
+          "dependencies": ["sqlalchemy"],
+          "tags": ["SQLAlchemy", "ORM", "模型"]
+        },
+        {
+          "id": "example-09-03",
+          "title": "数据库CRUD操作",
+          "description": "演示使用SQLAlchemy进行增删改查操作和复杂查询。",
+          "file_path": "examples/module-09/03_crud_operations.py",
+          "language": "python",
+          "dependencies": ["sqlalchemy"],
+          "tags": ["SQLAlchemy", "CRUD", "查询"]
+        }
+      ],
+      "practice_projects": [
+        {
+          "id": "project-09-01",
+          "title": "博客数据库设计",
+          "description": "设计并实现一个博客系统的数据库，包括用户、文章、评论等表，使用SQLAlchemy ORM。",
+          "difficulty": "intermediate",
+          "requirements": [
+            "设计用户表（User）",
+            "设计文章表（Post）",
+            "设计评论表（Comment）",
+            "建立表之间的关系（一对多、多对多）",
+            "实现基本的CRUD操作",
+            "编写查询函数（按作者查询文章、获取文章评论等）"
+          ],
+          "scaffold_path": "examples/module-09/projects/blog_db/scaffold",
+          "solution_path": "examples/module-09/projects/blog_db/solution",
+          "test_file_path": "examples/module-09/projects/blog_db/test_db.py",
+          "estimated_hours": 5,
+          "tags": ["SQLAlchemy", "数据库设计", "关系", "ORM"]
+        }
+      ]
+    },
+    {
+      "id": "module-10-api-design-auth",
+      "title": "API设计和认证授权",
+      "description": "学习RESTful API设计的最佳实践和用户认证授权机制，掌握JWT令牌认证、密码安全存储、基于角色的访问控制等安全实践。",
+      "order": 10,
+      "prerequisites": ["module-09-database-operations"],
+      "learning_objectives": [
+        "理解RESTful API设计原则",
+        "掌握资源命名和URL设计规范",
+        "学会实现API版本控制",
+        "掌握使用OpenAPI/Swagger生成API文档",
+        "掌握JWT令牌认证机制",
+        "学会安全地存储和验证密码",
+        "掌握基于角色的访问控制（RBAC）"
+      ],
+      "estimated_hours": 8,
+      "source_day": "new_content",
+      "topics": [
+        {
+          "id": "topic-10-01",
+          "title": "RESTful设计原则",
+          "content": "学习REST架构风格的核心原则和约束条件。",
+          "order": 1
+        },
+        {
+          "id": "topic-10-02",
+          "title": "资源和URL设计",
+          "content": "学习如何设计清晰、一致的API资源和URL结构。",
+          "order": 2
+        },
+        {
+          "id": "topic-10-03",
+          "title": "API版本控制和文档",
+          "content": "学习API版本控制策略和使用OpenAPI规范生成文档。",
+          "order": 3
+        },
+        {
+          "id": "topic-10-04",
+          "title": "JWT令牌认证",
+          "content": "学习JWT的结构、生成、验证和使用场景。",
+          "order": 4
+        },
+        {
+          "id": "topic-10-05",
+          "title": "密码安全和权限控制",
+          "content": "学习密码哈希存储和基于角色的访问控制（RBAC）。",
+          "order": 5
+        }
+      ],
+      "code_examples": [
+        {
+          "id": "example-10-01",
+          "title": "RESTful资源设计",
+          "description": "演示如何设计符合RESTful规范的API资源和端点。",
+          "file_path": "examples/module-10/01_restful_design.py",
+          "language": "python",
+          "dependencies": ["fastapi"],
+          "tags": ["RESTful", "API设计", "资源"]
+        },
+        {
+          "id": "example-10-02",
+          "title": "JWT令牌认证",
+          "description": "演示如何生成JWT令牌、验证令牌和提取用户信息。",
+          "file_path": "examples/module-10/02_jwt_authentication.py",
+          "language": "python",
+          "dependencies": ["pyjwt", "bcrypt"],
+          "tags": ["JWT", "令牌", "认证"]
+        },
+        {
+          "id": "example-10-03",
+          "title": "完整认证系统",
+          "description": "演示如何在FastAPI中实现完整的用户注册、登录和受保护的路由。",
+          "file_path": "examples/module-10/03_complete_auth_system.py",
+          "language": "python",
+          "dependencies": ["fastapi", "pyjwt", "bcrypt", "sqlalchemy"],
+          "tags": ["FastAPI", "认证", "JWT", "安全", "RBAC"]
+        }
+      ],
+      "practice_projects": [
+        {
+          "id": "project-10-01",
+          "title": "完整的认证API系统",
+          "description": "实现一个完整的用户认证和授权系统，包括注册、登录、权限控制和受保护的API端点，集成数据库和API文档。",
+          "difficulty": "advanced",
+          "requirements": [
+            "设计RESTful API端点（用户、认证、资源管理）",
+            "实现用户注册功能（密码哈希存储）",
+            "实现用户登录功能（返回JWT令牌）",
+            "实现令牌验证中间件",
+            "实现受保护的API端点",
+            "实现基于角色的权限控制",
+            "集成SQLAlchemy数据库",
+            "生成OpenAPI文档",
+            "实现令牌刷新机制"
+          ],
+          "scaffold_path": "examples/module-10/projects/auth_api_system/scaffold",
+          "solution_path": "examples/module-10/projects/auth_api_system/solution",
+          "test_file_path": "examples/module-10/projects/auth_api_system/test_auth_api.py",
+          "estimated_hours": 8,
+          "tags": ["认证", "授权", "JWT", "安全", "RBAC", "RESTful API", "数据库集成"]
+        }
+      ]
+    }
+  ]
+}
